@@ -14,7 +14,7 @@
     "coverage": "vitest run --coverage"
   },
   "dependencies": {
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.1",
     "mermaid": "11.17.2",
     "pptxgenjs": "4.0.0",
     "react": "19.3.1",
